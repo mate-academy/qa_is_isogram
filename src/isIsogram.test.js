@@ -20,14 +20,14 @@ describe('isIsogram', () => {
   });
 
   it(`"MMMMmaamamaaa" - isogram false`, () => {
-    expect(isIsogram('Adam')).toBe(false);
+    expect(isIsogram('MMMMmaamamaaa')).toBe(false);
   });
 
   it(`"Father" - isogram true`, () => {
     expect(isIsogram('Father')).toBe(true);
   });
 
-  it(`"Carbonara" - isogram false`, () => {
-    expect(isIsogram('Carbonara')).toBe(false);
+  it(`"look" - isogram false`, () => {
+    expect(isIsogram('look')).toBe(false);
   });
 });
